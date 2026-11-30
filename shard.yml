@@ -6,4 +6,5 @@ description: Per-platform user data, atomic writes, versioned save slots and set
 
 dependencies:
   garnet-ecs:
-    path: ../ecs
+    github: garnet-engine/ecs
+    branch: main
